@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.samocartoon.arenalendaria",
+    "sha256_cert_fingerprints": ["A2:B6:30:D2:1F:86:B5:13:C8:EB:3D:4E:51:80:03:E9:B2:B6:C4:D9:18:46:85:E1:46:56:09:07:D8:6D:AC:52"]
+  }
+}]
